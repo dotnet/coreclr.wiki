@@ -1,12 +1,22 @@
 # Building the repository #
 
-CoreCLR repo can be built from a regular, non-admin command prompt. Currently, the repo supports building CoreCLR.dll (and its various native binaries), mscorlib.dll and the accompanying tests for the following platforms and build configurations:
+The CoreCLR repo can be built from a regular, non-admin command prompt. The build builds CoreCLR (and its various native binaries), mscorlib and the accompanying tests for the following platforms and build configurations:
 
 **Windows**
 
 - X64 - Debug and Release
 
-We have work in progress to bring more tests online and support more platforms in the near future. As can be seen from the repo home page (the Linux build status labels), we are bringing up Linux support. Once the engineering support (e.g. build and validation) is functionally complete, we will share the details on how to build and test the product on Linux.
+**Linux**
+
+- X64 - Debug and Release ([Instructions](Building-and-Running-CoreCLR-on-Linux))
+
+**Mac OS X**
+
+- X64 Debug ([Unofficial instructions](http://praeclarum.org/post/110552954728/building-and-running-nets-coreclr-on-os-x))
+
+The CoreCLR build and test suite is a work in progress. We are improving Linux and Mac OS X support and adding more tests for all platforms. See [CoreCLR Issues](https://github.com/dotnet/coreclr/issues) to find out about specific work items.
+
+# Windows Build Instructions
 
 ## Prerequisites ##
 
@@ -40,8 +50,7 @@ This will do a clean x64/Debug build of CoreCLR, its native components, Mscorlib
 - A Nuget package, Microsoft.Dotnet.CoreCLR, will also be created under `<repo_root>\Binaries\Product\<arch>\<flavor>\.nuget` folder. 
 - Test binaries will be dropped under `<repo_root>\Binaries\Tests\<arch>\<flavor>` folder
 
-Doing **build /?** will give details on the supported parameters.
-
+**build /?** will list supported parameters.
 
 ## Building and running tests ##
 
@@ -49,7 +58,9 @@ Doing **build /?** will give details on the supported parameters.
 
 In a clean command prompt, issue the following command: 
 
-    <repo_root>\tests\buildtest.cmd x64 release clean
+    <repo_root>\tests\buildtest.cmd clean
+
+**buildtest /?** will list supported parameters.
 
 **Note:** The above command (or building from the repo_root) must be done once, at the least, to ensure that all test dependencies are initialized correctly. 
 
@@ -57,7 +68,9 @@ In Visual Studio, open `<repo_root>\tests\src\AllTestProjects.sln`, build all th
 
 **Running Tests**
 
-In a clean command prompt: `<repo_root>\tests\runtest.cmd x64 release <Absolute path to previously built product binaries>`
+In a clean command prompt: `<repo_root>\tests\runtest.cmd`
+
+**runtest /?** will list supported parameters.
 
 This will generate the report named as `TestRun_<arch>_<flavor>.html` (e.g. `TestRun_x64__release.html`) in the current folder. It will also copy all the test dependencies to the folder passed at the command line.
 

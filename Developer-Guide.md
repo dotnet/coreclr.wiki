@@ -17,9 +17,9 @@ The CoreCLR repo can be built from a regular, non-admin command prompt. The buil
 | ARM32 | &#x25EF; | &#x25EF;| &#x25EF; |
 |       | [Instructions][Windows-instructions] | [Instructions][Linux-instructions] | [Instructions][OSX-instructions] |  
 
-[Windows-instructions]: https://github.com/dotnet/coreclr/wiki/Windows-Instructions
-[Linux-instructions]: https://github.com/dotnet/coreclr/wiki/Linux-Instructions
-[OSX-instructions]: https://github.com/dotnet/coreclr/wiki/OS-X-instructions
+[Windows-instructions]: https://github.com/dotnet/coreclr/blob/master/Documentation/windows-instructions.md
+[Linux-instructions]: https://github.com/dotnet/coreclr/blob/master/Documentation/linux-instructions.md
+[OSX-instructions]: https://github.com/dotnet/coreclr/blob/master/Documentation/osx-instructions.md
 
 The CoreCLR build and test suite is a work in progress. The .NET Core team and the community are improving Linux and Mac OS X support on a daily basis are and adding more tests for all platforms. See [CoreCLR Issues](https://github.com/dotnet/coreclr/issues) to find out about specific work items or report issues.
 

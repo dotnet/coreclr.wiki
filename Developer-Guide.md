@@ -14,7 +14,7 @@ Microsoft published CoreCLR to GitHub, with the following goals:
 
 The project has the following priorities, set by the .NET Team:
 
-- x64 is the priority chip to support. x86 and ARM will follow.
+- x64 is the priority chip to support. x86 and ARM32 will follow.
 - Windows, Linux and OS X support have the same priority.
 - Porting is a higher priority (at this time) than new features.
 

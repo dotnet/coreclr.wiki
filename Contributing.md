@@ -1,8 +1,3 @@
-Project Priorities
-==================
-
-The current priority for the team is making [.NET Core](http://blogs.msdn.com/b/dotnet/archive/2014/12/04/introducing-net-core.aspx) work on Linux and Mac OS X.
-
 Contribution Guidelines
 =======================
 

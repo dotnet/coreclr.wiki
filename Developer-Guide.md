@@ -1,9 +1,7 @@
 Intro to CoreCLR
 ================
 
-CoreCLR is a self-contained .NET runtime that implements [ECMA 335](https://github.com/dotnet/coreclr/blob/master/Documentation/dotnet-standards.md). It is relatively straightforward to port to various architectures and/or platforms. It support a variety of installation options, having no specific deployment requirements itself.
-
-The [Book of the Runtime](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md#book-of-the-runtime) is a great source of [documentation](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md) and insight to learn more about CoreCLR. 
+CoreCLR is a self-contained .NET runtime that implements [ECMA 335](https://github.com/dotnet/coreclr/blob/master/Documentation/dotnet-standards.md). It is can be ported to various architectures and/or platforms. It support a variety of installation options, having no specific deployment requirements itself.
 
 Building the repository
 =======================

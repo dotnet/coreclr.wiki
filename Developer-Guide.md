@@ -3,7 +3,7 @@ Intro to CoreCLR
 
 CoreCLR is a self-contained .NET runtime that implements [ECMA 335](https://github.com/dotnet/coreclr/blob/master/Documentation/dotnet-standards.md). It is relatively straightforward to port to various architectures and/or platforms. It support a variety of installation options, having no specific deployment requirements itself.
 
-The [Book of the Runtime](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md#book-of-the-runtime) is a great source of information and insight to learn more about CoreCLR. 
+The [Book of the Runtime](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md#book-of-the-runtime) is a great source of [documentation](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md) and insight to learn more about CoreCLR. 
 
 Building the repository
 =======================
@@ -21,7 +21,7 @@ The CoreCLR repo can be built from a regular, non-admin command prompt. The buil
 [Linux-instructions]: https://github.com/dotnet/coreclr/blob/master/Documentation/linux-instructions.md
 [OSX-instructions]: https://github.com/dotnet/coreclr/blob/master/Documentation/osx-instructions.md
 
-The CoreCLR build and test suite is a work in progress. The .NET Core team and the community are improving Linux and Mac OS X support on a daily basis are and adding more tests for all platforms. See [CoreCLR Issues](https://github.com/dotnet/coreclr/issues) to find out about specific work items or report issues.
+The CoreCLR build and test suite is a work in progress, as are the [building and testing instructions](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md#product-instructions). The .NET Core team and the community are improving Linux and OS X support on a daily basis are and adding more tests for all platforms. See [CoreCLR Issues](https://github.com/dotnet/coreclr/issues) to find out about specific work items or report issues.
 
 Support for x86 and ARM32 will come over time. The priority is to bring up x64. 
 

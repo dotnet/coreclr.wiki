@@ -14,4 +14,4 @@ Learn about the product:
 
 - [Book of the Runtime](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md#book-of-the-runtime) 
 - Other [documentation](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md)
-- [.NET Standards](dotnet-standards.md)
+- [.NET Standards](https://github.com/dotnet/coreclr/blob/master/Documentation/dotnet-standards.md)

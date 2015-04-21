@@ -1,6 +1,3 @@
-Contribution Guidelines
-=======================
-
 Please always start your contribution with an Issue, per [.NET Core Contributions](https://github.com/dotnet/corefx/wiki/Contributing). The recommended contribution workflow is described in those guidelines.
 
 The team will prefer incoming PRs and issues that align with the project priority (see above). 

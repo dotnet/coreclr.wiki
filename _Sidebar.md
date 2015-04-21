@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Developer Guide]]
- * [[Contributing]]
+* [[Contributing]]
  * [[Garbage Collector Contributions]]
  * [[Performance Requirements]]
  * [[Validating Changes]]

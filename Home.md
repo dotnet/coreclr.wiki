@@ -1,17 +1,20 @@
-**Welcome to the CoreCLR Wiki!**
+The .NET Core project does not use GitHub Wikis, but includes [documentation](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md) in the repo. We use the repo to enable the [GitHub Flow](https://guides.github.com/introduction/flow/index.html) on documentation, which the wiki does not provide. 
 
-This is the developer wiki for .NET Core Runtime repository. You can browse the wiki by selecting topics from the sidebar on the right. 
+Check out the following links to find helpful information about the .NET Core product and for contributing to and using the code in the repo.
 
-Learn about the project:
+### Learn about .NET Core
 
-- How to [build the repository](https://github.com/dotnet/coreclr/wiki/Developer-Guide#building-the-repository).
-- [Product instructions](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md#product-instructions)
-- How to use the runtime on Windows, Linux and OS X.
-- [Project priorities](https://github.com/dotnet/coreclr/wiki/Developer-Guide#project-goals-and-priorities)
-- [Contribution guidelines](https://github.com/dotnet/coreclr/wiki/Contributing)
+- [.NET Core documentation](http://dotnet.readthedocs.org)
+- [Book of the Runtime](https://github.com/dotnet/coreclr/tree/master/Documentation#book-of-the-runtime)
 
-Learn about the product:
+### .NET Core contributor info
 
-- [Book of the Runtime](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md#book-of-the-runtime) 
-- Other [documentation](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md)
-- [.NET Standards](https://github.com/dotnet/coreclr/blob/master/Documentation/dotnet-standards.md)
+- [Project priorities](https://github.com/dotnet/coreclr/blob/master/project-priorities.md)
+- [Contribution guidelines](https://github.com/dotnet/coreclr/blob/master/contributing.md)
+
+### Using .NET Core repo:
+
+- [Build the repository](https://github.com/dotnet/coreclr/blob/master/developer-guide.md).
+- [Use .NET Core](https://github.com/dotnet/coreclr/blob/master/Documentation#get-net-core)
+- [Repo documentation](https://github.com/dotnet/coreclr/blob/master/Documentation)
+

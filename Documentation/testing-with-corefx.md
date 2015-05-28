@@ -1,7 +1,5 @@
-We have ported very few of our CoreCLR and mscorlib tests to the repo. When we do, this topic will grow. Until then, the following technique is a good sanity test for your changes.
-
-Validating your changes using CoreFX
-====================================
+Testing with CoreFX
+===================
 
 It may be valuable to use CoreFX tests to validate your changes to CoreCLR or mscorlib.
 

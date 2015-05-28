@@ -1,27 +1,7 @@
-Intro to CoreCLR
-================
+Developer Guide
+===============
 
-CoreCLR is a self-contained .NET runtime that implements [ECMA 335](https://github.com/dotnet/coreclr/blob/master/Documentation/dotnet-standards.md). It is can be ported to multiple architectures and/or platforms. It support a variety of installation options, having no specific deployment requirements itself.
-
-Project Goals and Priorities
-============================
-
-Microsoft published CoreCLR to GitHub, with the following goals:
-
-- Establish a high-quality open source .NET implementation, with [CoreCLR](https://github.com/dotnet/coreclr) and [CoreFX](https://github.com/dotnet/corefx).
-- Port CoreCLR to Linux and OS X (already supported on Windows).
-- Support the community extending CoreCLR in various ways (e.g. [FreeBSD support](https://github.com/dotnet/coreclr/issues/455)).
-
-The project has the following priorities, set by the .NET Team:
-
-- x64 is the priority chip to support. x86 and ARM32 will follow.
-- Windows, Linux and OS X support have the same priority.
-- Porting is a higher priority (at this time) than new features.
-
-Contributing
-============
-
-Please read [Contributing](https://github.com/dotnet/coreclr/wiki/Contributing) to .NET Core before making your first contribution.
+This guide provides instructions (mostly as links) on how to build the repo and implement improvements. It will expand over time.
 
 Building the repository
 =======================
@@ -39,7 +19,7 @@ The CoreCLR repo can be built from a regular, non-admin command prompt. The buil
 [Linux-instructions]: https://github.com/dotnet/coreclr/blob/master/Documentation/linux-instructions.md
 [OSX-instructions]: https://github.com/dotnet/coreclr/blob/master/Documentation/osx-instructions.md
 
-The CoreCLR build and test suite is a work in progress, as are the [building and testing instructions](https://github.com/dotnet/coreclr/blob/master/Documentation/README.md#product-instructions). The .NET Core team and the community are improving Linux and OS X support on a daily basis are and adding more tests for all platforms. See [CoreCLR Issues](https://github.com/dotnet/coreclr/issues) to find out about specific work items or report issues.
+The CoreCLR build and test suite is a work in progress, as are the [building and testing instructions](README.md). The .NET Core team and the community are improving Linux and OS X support on a daily basis are and adding more tests for all platforms. See [CoreCLR Issues](https://github.com/dotnet/coreclr/issues) to find out about specific work items or report issues.
 
 Understanding the TFS-Git Mirror
 ================================
